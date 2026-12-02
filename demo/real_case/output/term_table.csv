@@ -1,0 +1,5 @@
+term_en,term_zh,variant,first_use,note
+graph neural network,图神经网络,GNN,Graph neural networks (GNN),首次使用为全称 + 括号缩写，后续可直接用 GNN。
+multilayer perceptron,多层感知机,MLP,multilayer perceptron (MLP),首次使用为全称 + 括号缩写。
+mean absolute error,平均绝对误差,MAE,mean absolute error (MAE),首次使用为全称 + 括号缩写。
+root mean square error,均方根误差,RMSE,"RMSE (Wang et al., 2021)",原文未展开全称，建议补全为 root mean square error (RMSE)。

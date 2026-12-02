@@ -1,0 +1,15 @@
+{
+  "case_id": "writing-02-real-demo",
+  "title": "GNN 分子性质预测方法段润色（真实稿件示例）",
+  "material": "original.txt",
+  "output_contract": {
+    "polished_text": "string",
+    "edit_log": "list",
+    "term_table": "list",
+    "verification": "list"
+  },
+  "genre": "期刊论文方法段",
+  "audience": "计算化学 / 材料科学同行",
+  "format": "markdown",
+  "style": "学术、客观、克制"
+}

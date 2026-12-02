@@ -1,0 +1,7 @@
+id,original,revised,type,reason,location
+1,play a crucial role,plays a crucial role,grammar,主语 Accurate prediction 为单数，谓语动词需用第三人称单数。,第1句
+2,has become,have become,grammar,主语 Graph neural networks 为复数，谓语需用原形 have。,第1段第2句
+3,due to its ability,owing to their ability,word_choice,代词 its 与复数主语 networks 不一致，改为 their；due to 置于句中作原因状语改为 owing to 更正式。,第1段第2句
+4,outperform multilayer perceptron,outperforms multilayer perceptron,grammar,定语从句先行词 framework 为单数，动词需用 outperforms。,第1段第3句
+5,which make it easy,which makes it easy,grammar,which 指代 feature(s)，从句谓语需用单数 makes。,第2段第2句
+6,can not directly scale,cannot directly scale,spelling,规范拼写为 cannot，与上文 cannot handle 保持一致（否定语义未变，守卫生成器视为等价）。,第2段第7句

@@ -1,0 +1,252 @@
+{
+  "fail": 1,
+  "warn": 0,
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "number_unit_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "citation_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "figref_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "formula_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "FAIL",
+      "check": "qualifier_conservation",
+      "msg": "限定词被增删/替换(原17词, 改16词; 否定 原3→改3)。可能加强/削弱结论。"
+    },
+    {
+      "level": "PASS",
+      "check": "edit_log_completeness",
+      "msg": "修改共6条, 字段缺失0条, 类型非法0条"
+    },
+    {
+      "level": "PASS",
+      "check": "edit_locatable",
+      "msg": "0条修改的原文片段在底稿中找不到"
+    }
+  ],
+  "guard_table": [
+    {
+      "kind": "citation",
+      "text": "(li et al., 2020; zhang, 2019)",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "(wang et al., 2021)",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "[12]",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "[18,19]",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "eq. (2",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "figure 3",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "table 1",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "formula",
+      "text": "$e_a = -k_b t \\ln(k/a)$",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "0.12 ev",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "3.2 nm",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "40%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "5.1%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "555 k",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "82.3%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "99.5%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "any",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "approximately",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "at least",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "below",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "can",
+      "original_count": 2,
+      "polished_count": 2,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "compared to",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "less than",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "likely",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "may",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "more than",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "not",
+      "original_count": 3,
+      "polished_count": 3,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "significantly",
+      "original_count": 1,
+      "polished_count": 0,
+      "status": "missing"
+    },
+    {
+      "kind": "qualifier",
+      "text": "up to",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "vs",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    }
+  ],
+  "guards_original": 39,
+  "guards_polished": 37,
+  "qualifiers_original": 17,
+  "qualifiers_polished": 16,
+  "negators_original": 3,
+  "negators_polished": 3
+}

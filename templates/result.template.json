@@ -1,0 +1,26 @@
+{
+  "case_id": "case-XXXX",
+  "status": "ok",
+  "summary": { "edits": 0, "terms": 0, "fail": 0, "warn": 0 },
+  "uncertainty": [],
+  "change_records": [],
+  "sources": [],
+  "verification": [],
+  "verification_counts": {
+    "edits": 0, "terms": 0,
+    "guards_original": 0, "guards_polished": 0,
+    "qualifiers_original": 0, "qualifiers_polished": 0,
+    "negators_original": 0, "negators_polished": 0,
+    "fail": 0, "warn": 0
+  },
+  "guard_table": [],
+  "contract_check": { "contract_total": 0, "contract_covered": 0, "contract_missing": [] },
+  "artifacts": {
+    "polished_text": "polished.md",
+    "edit_log": "edit_log.csv",
+    "term_table": "term_table.csv",
+    "verification_report": "verification_report.md",
+    "guard_table": "guard_table.json",
+    "contract": "contract.json"
+  }
+}

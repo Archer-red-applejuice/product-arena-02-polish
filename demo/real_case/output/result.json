@@ -1,0 +1,362 @@
+{
+  "polished_text": "Accurate prediction of molecular properties plays a crucial role in drug discovery and materials science. Graph neural networks (GNN) have become the dominant approach for this task, owing to their ability to encode molecular topology. In this work, we propose a message-passing framework that significantly outperforms multilayer perceptron (MLP) baselines on the QM9 dataset (99.5% accuracy vs 82.3%, Figure 3). Our method approximately reduces the memory usage by up to 40%, but it cannot handle very large graphs [12].\n\nThe activation energy is computed by the Arrhenius equation $E_a = -k_B T \\ln(k/A)$ as shown in Eq. (2), where k_B is the Boltzmann constant and T is the temperature. The model does not require any hand-crafted feature, which makes it easy to deploy. Compared to GCN, our model is likely more robust to noise, and it may generalize better to unseen molecules. We evaluate the framework on 3.2 nm catalyst particles at 555 K, achieving a mean absolute error (MAE) below 0.12 eV [18,19]. Table 1 shows that the proposed model outperforms the state-of-the-art methods by at least 5.1% in terms of RMSE (Wang et al., 2021). The training time is less than two hours on a single GPU with 16 GB memory, which demonstrates the efficiency of our approach. However, the method cannot directly scale to graphs with more than one million nodes, and we leave this issue to future work (Li et al., 2020; Zhang, 2019).",
+  "edit_log": [
+    {
+      "id": "E1",
+      "original": "play a crucial role",
+      "revised": "plays a crucial role",
+      "type": "grammar",
+      "reason": "主语 Accurate prediction 为单数，谓语动词需用第三人称单数。",
+      "location": "第1句"
+    },
+    {
+      "id": "E2",
+      "original": "has become",
+      "revised": "have become",
+      "type": "grammar",
+      "reason": "主语 Graph neural networks 为复数，谓语需用原形 have。",
+      "location": "第1段第2句"
+    },
+    {
+      "id": "E3",
+      "original": "due to its ability",
+      "revised": "owing to their ability",
+      "type": "word_choice",
+      "reason": "代词 its 与复数主语 networks 不一致，改为 their；due to 置于句中作原因状语改为 owing to 更正式。",
+      "location": "第1段第2句"
+    },
+    {
+      "id": "E4",
+      "original": "outperform multilayer perceptron",
+      "revised": "outperforms multilayer perceptron",
+      "type": "grammar",
+      "reason": "定语从句先行词 framework 为单数，动词需用 outperforms。",
+      "location": "第1段第3句"
+    },
+    {
+      "id": "E5",
+      "original": "which make it easy",
+      "revised": "which makes it easy",
+      "type": "grammar",
+      "reason": "which 指代 feature(s)，从句谓语需用单数 makes。",
+      "location": "第2段第2句"
+    },
+    {
+      "id": "E6",
+      "original": "can not directly scale",
+      "revised": "cannot directly scale",
+      "type": "spelling",
+      "reason": "规范拼写为 cannot，与上文 cannot handle 保持一致（否定语义未变，守卫生成器视为等价）。",
+      "location": "第2段第7句"
+    }
+  ],
+  "term_table": [
+    {
+      "term_en": "graph neural network",
+      "term_zh": "图神经网络",
+      "variant": "GNN",
+      "first_use": "Graph neural networks (GNN)",
+      "note": "首次使用为全称 + 括号缩写，后续可直接用 GNN。"
+    },
+    {
+      "term_en": "multilayer perceptron",
+      "term_zh": "多层感知机",
+      "variant": "MLP",
+      "first_use": "multilayer perceptron (MLP)",
+      "note": "首次使用为全称 + 括号缩写。"
+    },
+    {
+      "term_en": "mean absolute error",
+      "term_zh": "平均绝对误差",
+      "variant": "MAE",
+      "first_use": "mean absolute error (MAE)",
+      "note": "首次使用为全称 + 括号缩写。"
+    },
+    {
+      "term_en": "root mean square error",
+      "term_zh": "均方根误差",
+      "variant": "RMSE",
+      "first_use": "RMSE (Wang et al., 2021)",
+      "note": "原文未展开全称，建议补全为 root mean square error (RMSE)。"
+    }
+  ],
+  "verification": [
+    {
+      "level": "PASS",
+      "check": "number_unit_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "citation_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "figref_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "formula_conservation",
+      "msg": "守恒"
+    },
+    {
+      "level": "PASS",
+      "check": "qualifier_conservation",
+      "msg": "限定词守恒(17词, 否定3处不变)"
+    },
+    {
+      "level": "PASS",
+      "check": "edit_log_completeness",
+      "msg": "修改共6条, 字段缺失0条, 类型非法0条"
+    },
+    {
+      "level": "PASS",
+      "check": "edit_locatable",
+      "msg": "0条修改的原文片段在底稿中找不到"
+    }
+  ],
+  "case_id": "writing-02-real-demo",
+  "status": "ok",
+  "summary": {
+    "edits": 6,
+    "terms": 4,
+    "fail": 0,
+    "warn": 0
+  },
+  "uncertainty": [],
+  "change_records": [],
+  "sources": [],
+  "verification_counts": {
+    "edits": 6,
+    "terms": 4,
+    "guards_original": 39,
+    "guards_polished": 38,
+    "qualifiers_original": 17,
+    "qualifiers_polished": 17,
+    "negators_original": 3,
+    "negators_polished": 3,
+    "fail": 0,
+    "warn": 0
+  },
+  "guard_table": [
+    {
+      "kind": "citation",
+      "text": "(Li et al., 2020; Zhang, 2019)",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "(Wang et al., 2021)",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "[12]",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "citation",
+      "text": "[18,19]",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "Eq. (2",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "Figure 3",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "figref",
+      "text": "Table 1",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "formula",
+      "text": "$E_a = -k_B T \\ln(k/A)$",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "0.12 eV",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "3.2 nm",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "40%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "5.1%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "555 K",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "82.3%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "number_unit",
+      "text": "99.5%",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "any",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "approximately",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "at least",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "below",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "can",
+      "original_count": 2,
+      "polished_count": 2,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "Compared to",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "less than",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "likely",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "may",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "more than",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "not",
+      "original_count": 3,
+      "polished_count": 3,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "significantly",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "up to",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    },
+    {
+      "kind": "qualifier",
+      "text": "vs",
+      "original_count": 1,
+      "polished_count": 1,
+      "status": "kept"
+    }
+  ],
+  "contract_check": {
+    "contract_total": 4,
+    "contract_covered": 4,
+    "contract_missing": [],
+    "note": "output_contract 字段值已合并到 result.json 顶层"
+  },
+  "artifacts": {
+    "polished_text": "polished.md",
+    "edit_log": "edit_log.csv",
+    "term_table": "term_table.csv",
+    "verification_report": "verification_report.md",
+    "guard_table": "guard_table.json",
+    "contract": "contract.json"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "edits": [
+    {
+      "id": "E1",
+      "original": "play a crucial role",
+      "revised": "plays a crucial role",
+      "type": "grammar",
+      "reason": "主语 Accurate prediction 为单数，谓语动词需用第三人称单数。",
+      "location": "第1句"
+    },
+    {
+      "id": "E2",
+      "original": "has become",
+      "revised": "have become",
+      "type": "grammar",
+      "reason": "主语 Graph neural networks 为复数，谓语需用原形 have。",
+      "location": "第1段第2句"
+    },
+    {
+      "id": "E3",
+      "original": "due to its ability",
+      "revised": "owing to their ability",
+      "type": "word_choice",
+      "reason": "代词 its 与复数主语 networks 不一致，改为 their；due to 置于句中作原因状语改为 owing to 更正式。",
+      "location": "第1段第2句"
+    },
+    {
+      "id": "E4",
+      "original": "outperform multilayer perceptron",
+      "revised": "outperforms multilayer perceptron",
+      "type": "grammar",
+      "reason": "定语从句先行词 framework 为单数，动词需用 outperforms。",
+      "location": "第1段第3句"
+    },
+    {
+      "id": "E5",
+      "original": "which make it easy",
+      "revised": "which makes it easy",
+      "type": "grammar",
+      "reason": "which 指代 feature(s)，从句谓语需用单数 makes。",
+      "location": "第2段第2句"
+    },
+    {
+      "id": "E6",
+      "original": "can not directly scale",
+      "revised": "cannot directly scale",
+      "type": "spelling",
+      "reason": "规范拼写为 cannot，与上文 cannot handle 保持一致（否定语义未变，守卫生成器视为等价）。",
+      "location": "第2段第7句"
+    }
+  ]
+}

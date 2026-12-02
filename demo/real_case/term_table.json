@@ -1,0 +1,32 @@
+{
+  "terms": [
+    {
+      "term_en": "graph neural network",
+      "term_zh": "图神经网络",
+      "variant": "GNN",
+      "first_use": "Graph neural networks (GNN)",
+      "note": "首次使用为全称 + 括号缩写，后续可直接用 GNN。"
+    },
+    {
+      "term_en": "multilayer perceptron",
+      "term_zh": "多层感知机",
+      "variant": "MLP",
+      "first_use": "multilayer perceptron (MLP)",
+      "note": "首次使用为全称 + 括号缩写。"
+    },
+    {
+      "term_en": "mean absolute error",
+      "term_zh": "平均绝对误差",
+      "variant": "MAE",
+      "first_use": "mean absolute error (MAE)",
+      "note": "首次使用为全称 + 括号缩写。"
+    },
+    {
+      "term_en": "root mean square error",
+      "term_zh": "均方根误差",
+      "variant": "RMSE",
+      "first_use": "RMSE (Wang et al., 2021)",
+      "note": "原文未展开全称，建议补全为 root mean square error (RMSE)。"
+    }
+  ]
+}

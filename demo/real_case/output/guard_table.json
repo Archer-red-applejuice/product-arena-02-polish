@@ -1,0 +1,205 @@
+[
+  {
+    "kind": "citation",
+    "text": "(Li et al., 2020; Zhang, 2019)",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "citation",
+    "text": "(Wang et al., 2021)",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "citation",
+    "text": "[12]",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "citation",
+    "text": "[18,19]",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "figref",
+    "text": "Eq. (2",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "figref",
+    "text": "Figure 3",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "figref",
+    "text": "Table 1",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "formula",
+    "text": "$E_a = -k_B T \\ln(k/A)$",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "0.12 eV",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "3.2 nm",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "40%",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "5.1%",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "555 K",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "82.3%",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "number_unit",
+    "text": "99.5%",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "any",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "approximately",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "at least",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "below",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "can",
+    "original_count": 2,
+    "polished_count": 2,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "Compared to",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "less than",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "likely",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "may",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "more than",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "not",
+    "original_count": 3,
+    "polished_count": 3,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "significantly",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "up to",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  },
+  {
+    "kind": "qualifier",
+    "text": "vs",
+    "original_count": 1,
+    "polished_count": 1,
+    "status": "kept"
+  }
+]
